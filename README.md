@@ -13,3 +13,5 @@ This program is a simple desktop app that turns your photos into high-quality pe
 * Use clear photos with good lighting.
 * Photos with a plain background make the sketch look much cleaner.
 * Portraits (photos of faces) give the most artistic results.
+
+![alt text](image.png)
